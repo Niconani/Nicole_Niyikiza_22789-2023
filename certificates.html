@@ -1,0 +1,88 @@
+<!-- NIYIKIZA Nicole -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NIYIKIZA Nicole | Certificates</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/jpeg" href="titlepic.jpeg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="header-content">
+        <div class="header-image">
+            <img src="Image\profile.jpg" alt="NIYIKIZA Nicole">
+        </div>
+        <div class="header-text">
+            <h1>NIYIKIZA Nicole</h1>
+            <p>Web Developer | Learner | Creative Thinker</p>
+<header>
+        <div class="social-icons">
+ <a href="https://github.com/Niconani" target="_blank"><i class="fab fa-github"></i></a>
+  <a href="https://www.linkedin.com/in/NiyikizaNicole" target="_blank"><i class="fab fa-linkedin"></i></a>
+ <a href="https://www.instagram.com/nicole_mine12" target="_blank"><i class="fab fa-instagram"></i></a>
+<a href="https://www.facebook.com/NIYIKIZANicole" target="_blank"><i class="fab fa-facebook"></i></a>
+<a href="https://t.me/Nicole" target="_blank"><i class="fab fa-telegram"></i></a>
+   </div>
+   </div>
+   </div>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About Me</a>
+<a href="experience.html">Experience</a>
+<a href="projects.html">Projects</a>
+<a href="skills.html">Skills</a>
+<a href="certificates.html" class="active">Certificates</a>
+<a href="contact.html">Contact</a>
+</nav>
+<section>
+<h2>Certificates</h2>
+<div class="certificates">
+<div class="cert-card" onclick="openModal('cert1.jpg')">
+<h3>JavaScript Advanced</h3>
+<p>Completed an advanced JavaScript course on interactive web applications.</p>
+</div>
+<div class="cert-card" onclick="openModal('cert3.jpg')">
+<img src="Image\Advanced certificate.png" alt="Certificate 3">
+<h3>Advanceed TVET Certiﬁcate V in Networking</h3>
+<p>Successfully completed networking training during secondary school, gaining practical IT skills.</p>
+</div>
+</div>
+</section>
+<footer>
+<p>© 2025 NIYIKIZA Nicole. All rights reserved.</p>
+</footer>
+<script>
+window.addEventListener('load', () => { document.body.classList.add('loaded'); });
+
+// Modal functionality
+function openModal(src){
+  const modal = document.createElement('div');
+  modal.style.position = 'fixed';
+  modal.style.top = 0;
+  modal.style.left = 0;
+  modal.style.width = '100%';
+  modal.style.height = '100%';
+  modal.style.background = 'rgba(0,0,0,0.8)';
+  modal.style.display = 'flex';
+  modal.style.alignItems = 'center';
+  modal.style.justifyContent = 'center';
+  modal.style.zIndex = 1000;
+  modal.onclick = ()=> document.body.removeChild(modal);
+
+  const img = document.createElement('img');
+  img.src = src;
+  img.style.maxWidth = '80%';
+  img.style.maxHeight = '80%';
+  img.style.borderRadius = '10px';
+  modal.appendChild(img);
+
+  document.body.appendChild(modal);
+}
+</script>
+</body>
+</html>

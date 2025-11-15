@@ -1,0 +1,96 @@
+<!--   NIYIKIZA Nicole -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NIYIKIZA Nicole | Projects</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/jpeg" href="titlepic.jpeg">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="header-content">
+        <div class="header-image">
+            <img src="Image/profile.jpg" alt="NIYIKIZA Nicole">
+        </div>
+        <div class="header-text">
+            <h1>NIYIKIZA Nicole</h1>
+            <p>Web Developer | Learner | Creative Thinker</p>
+            <div class="social-icons">
+                <a href="https://github.com/Niconani" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/NiyikizaNicole" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://www.instagram.com/nicole_mine12" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/NIYIKIZANicole" target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="https://t.me/Nicole" target="_blank"><i class="fab fa-telegram"></i></a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Me</a>
+    <a href="experience.html">Experience</a>
+    <a href="projects.html" class="active">Projects</a>
+    <a href="skills.html">Skills</a>
+    <a href="certificates.html">Certificates</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<!-- ===== Projects Section ===== -->
+<section id="projects" class="section">
+<h2 class="section-title">Projects</h2>
+
+
+<div class="project-card">
+<img src="Image\cattle vaccination.png" alt="Cattle Vaccination System Screenshot" class="project-img">
+<h3>Cattle Vaccination System</h3>
+<p>
+A digital system that helps farmers and veterinarians track cattle vaccination schedules.
+It includes animal registration, vaccine reminders, and health history tracking.
+</p>
+<p><strong>Tools:</strong> HTML, CSS, JavaScript, MySQL</p>
+<button class="project-btn">View Project</button>
+</div>
+
+
+<div class="project-card">
+<img src="Image\Rural ticket.png" alt="Rural Ticket Services Screenshot" class="project-img">
+<h3>Rural Ticket Services</h3>
+<p>
+A web-based ticketing system designed for rural transport, allowing villagers to book
+and reserve tickets easily. Improves accessibility and reduces long waiting times.
+</p>
+<p><strong>Tools:</strong> HTML, CSS, JavaScript</p>
+<button class="project-btn">View Project</button>
+</div>
+</div>
+</section>
+
+
+<footer>
+<p>© 2025 NIYIKIZA Nicole. All rights reserved.</p>
+</footer>
+
+<script>
+window.addEventListener('load', () => { document.body.classList.add('loaded'); });
+
+function openProject(src){
+    const modal = document.createElement('div');
+    modal.className = "project-modal";
+    modal.onclick = () => document.body.removeChild(modal);
+
+    const img = document.createElement('img');
+    img.src = src;
+
+    modal.appendChild(img);
+    document.body.appendChild(modal);
+}
+</script>
+
+</body>
+</html>

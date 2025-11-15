@@ -1,0 +1,85 @@
+<!--  NIYIKIZA Nicole -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIYIKIZA Nicole | Portfolio</title>
+    <link rel="icon" type="image/jpeg" href="titlepic.jpeg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="header-content">
+        <div class="header-image">
+            <img src="Image\profile.jpg" alt="NIYIKIZA Nicole">
+        </div>
+        <div class="header-text">
+            <h1>NIYIKIZA Nicole</h1>
+            <p>Web Developer | Learner | Creative Thinker</p>
+            <div class="social-icons">
+                <a href="https://github.com/Niconani" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/NiyikizaNicole" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://www.instagram.com/nicole_mine12" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/NIYIKIZANicole" target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="https://t.me/Nicole" target="_blank"><i class="fab fa-telegram"></i></a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="about.html">About Me</a>
+    <a href="experience.html">Experience</a>
+    <a href="projects.html">Projects</a>
+    <a href="skills.html">Skills</a>
+    <a href="certificates.html">Certificates</a>
+    <a href="contact.html">Contact</a>
+</nav>
+<section id="welcome" class="flex-section">
+    <div class="image">
+        <img src="Image\Welcome.avif" alt="Welcome Image">
+    </div>
+    <div class="text">
+        <p>Hello! I am NIYIKIZA Nicole. Welcome to my personal portfolio website. Here you can explore my work, skills, experience, and certificates. I hope you enjoy browsing through my projects and learning more about me!</p>
+        <button onclick="document.querySelector('#about').scrollIntoView({behavior:'smooth'})">Learn More About Me</button>
+    </div>
+</section>
+
+<section id="about" class="flex-section">
+    <div class="text">
+        <h2>About Me</h2>
+        <p>I am a university student passionate about coding, design, and solving real-world problems. I am hardworking, creative, and committed to building impactful projects.</p>
+        <a href="Nicole_Resume.pdf" download class="resume-btn">Download My Resume</a>
+    </div>
+    <div class="image">
+        <img src="Image\IMG-20240111-WA0034.jpg" alt="About Me Image">
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 NIYIKIZA Nicole. All rights reserved.</p>
+</footer>
+
+<script>
+    function revealSections() {
+        const sections = document.querySelectorAll('section');
+        const triggerBottom = window.innerHeight / 1.2;
+        sections.forEach(section => {
+            const sectionTop = section.getBoundingClientRect().top;
+            if(sectionTop < triggerBottom) { section.classList.add('visible'); }
+        });
+    }
+
+    window.addEventListener('scroll', revealSections);
+    window.addEventListener('load', () => {
+        document.body.classList.add('loaded');
+        revealSections();
+    });
+</script>
+
+</body>
+</html>
